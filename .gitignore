@@ -1,0 +1,22 @@
+# Data
+data/
+dogs-vs-cats/
+PetImages/
+*.zip
+
+# Models
+models/keras/
+*.h5
+*.keras
+*.hdf5
+
+# Environments & Python
+__pycache__/
+venv/
+env/
+.env
+*.pyc
+*.pyo
+
+# Jupyter
+.ipynb_checkpoints/
