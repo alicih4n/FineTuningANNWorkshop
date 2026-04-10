@@ -1,22 +1,18 @@
-# Data
+# Datasets
 data/
-dogs-vs-cats/
-PetImages/
+cats_and_dogs/
 *.zip
 
-# Models
-models/keras/
+# Model Weights
+models/
 *.h5
 *.keras
 *.hdf5
+*.pb
 
-# Environments & Python
-__pycache__/
+# Environments & Cache
 venv/
 env/
-.env
-*.pyc
-*.pyo
-
-# Jupyter
+__pycache__/
 .ipynb_checkpoints/
+.DS_Store
